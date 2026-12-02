@@ -1,1 +1,18 @@
-# Ly Airways — Flight to the Next Chapter\n\nThiệp mời tốt nghiệp dạng boarding pass, kèm chín ảnh đã được cắt để bỏ màn hình laptop trong images/ và nút đăng ký Google Forms.\n\nSửa tên, ngày giờ, địa điểm và liên kết RSVP trong index.html. Chín ảnh đính kèm đã được lưu trong images/ để hiển thị công khai cùng trang. Thêm ảnh Drive sau khi cấp quyền truy cập thư mục. Nút nhạc phát giai điệu nhẹ tạo trong trình duyệt khi người xem bấm.\n\nGitHub Pages: repo Lethihuongly/graduation-2026 hiện mới có README. Thêm index.html vào repo, vào Settings → Pages, chọn nhánh main và thư mục /(root). URL mặc định theo dạng https://lethihuongly.github.io/graduation-2026/. Không cần mua miền cho địa chỉ github.io; miền riêng là tùy chọn.
+# Hương Ly · Chuyến bay đến chương mới
+
+Thiệp mời tốt nghiệp dạng boarding pass cho lễ tốt nghiệp CMC University, ngày 13/12/2026. Trang gồm đồng hồ đếm ngược, thư mời tương tác, hành trình 2023–2026, thông tin buổi lễ, thư viện ảnh mở phóng lớn, liên kết Google Maps/Calendar, nút đăng ký Google Forms và giai điệu nhẹ có thể bật/tắt.
+
+## Chạy tại chỗ
+
+Mở `index.html` trong trình duyệt. Giữ thư mục `images/` cùng cấp để các ảnh hiển thị.
+
+## Tùy chỉnh
+
+- Sửa lời mời, tên, thời gian, địa điểm và thông tin liên hệ trong `index.html`.
+- Sửa liên kết RSVP tại `https://forms.gle/5JGcwZGoDyPXSrRy7` nếu cần.
+- Thay các ảnh `images/memory-01.jpg` đến `images/memory-09.jpg` bằng ảnh khác cùng tên.
+- Nhạc được tạo trong trình duyệt và chỉ phát sau khi khách bấm “Bật nhạc”.
+
+## GitHub Pages
+
+Repo: `Lethihuongly/graduation-2026`. Sau khi đăng các tệp lên nhánh `main`, vào **Settings → Pages**, chọn deploy từ nhánh `main` và thư mục `/ (root)`. Địa chỉ Pages mặc định là `https://lethihuongly.github.io/graduation-2026/`; không cần mua tên miền riêng.
